@@ -1,6 +1,6 @@
 # Proxies: A Crash Course
 Remember this picture from Lab 100? Let's go a bit more in-depth. 
-![](images/proxy.svg.png)
+![](proxy.svg.png)
 
 ### What is a proxy server?
 A [proxy server](https://en.wikipedia.org/wiki/Proxy_server) is just 
@@ -62,6 +62,6 @@ which is what you do when you log onto the guest network.
 The only other way out is through the proxy, which can be dangerous... 
 but if you take this workshop with you on your journey you will be safe.  
 
-![IT'S DANGEROUS TO GO ALONE! TAKE THIS.](images/its-dangerous-take-this.jpg)
+![IT'S DANGEROUS TO GO ALONE! TAKE THIS.](its-dangerous-take-this.jpg)
 
 [Common Proxy Commands](Proxy-Commands.md)
