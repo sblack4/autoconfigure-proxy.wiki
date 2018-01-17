@@ -19,7 +19,7 @@ This was built with
 * java (JDK 1.8)
 * Maven
 
-If you're trying to download the maven repositories you'll need this command 
+If you're trying to download the maven repositories you might need this command to get around the proxy 
 ```sh
  mvn install -DproxySet=true -DproxyHost=<PROXY_HOST> -DproxyPort=<PROXY_PORT>
 ```
