@@ -4,6 +4,9 @@
 For how to use the CLI [Use](Use.md)
 
 ## About 
+If you have chrome check out this cool page on how chrome gets your proxy
+ [Chrome's advice on proxy settings](https://www.chromium.org/developers/design-documents/network-stack/debugging-net-proxy)
+
 For a crash course in proxies and why you can't reach the internet at work see [Proxy CrashCourse](ProxyCrashCourse.md)
 
 Or for a list of commands see [Proxy Commands](ProxyCommands.md)
